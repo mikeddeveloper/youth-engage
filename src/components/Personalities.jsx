@@ -28,6 +28,10 @@ const VIDEOS = [
     id: 'wS2HYfGDlM8',
     title: 'Dame Ololade Jokotade Oki - Part 1',
   },
+  {
+    id: 'pZiKR0rgB_U',
+    title: 'Youth Engage Programme Session',
+  },
 ];
 
 /* ── Person card ── */

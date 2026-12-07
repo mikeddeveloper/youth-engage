@@ -1,22 +1,5 @@
-import team from '../data/team';
+import founder from '../data/team';
 import './Team.css';
-
-function TeamCard({ name, number }) {
-  return (
-    <article className="team-card">
-      <div className="team-card__lanyard" aria-hidden="true">
-        <span />
-        <span />
-      </div>
-      <div className="team-card__clip" aria-hidden="true" />
-      <div className="team-card__badge">
-        <span className="team-card__eyebrow">YEP Team</span>
-        <h3 className="team-card__name">{name}</h3>
-        <span className="team-card__number">{String(number).padStart(2, '0')}</span>
-      </div>
-    </article>
-  );
-}
 
 export default function Team() {
   return (
@@ -27,31 +10,27 @@ export default function Team() {
             className="section-label"
             style={{ color: 'var(--red)', background: 'var(--red-tint)' }}
           >
-            Our Team
+            Our Founder
           </span>
           <h2 className="section-heading">
             The Drive Behind{' '}
             <span style={{ color: 'var(--red)' }}>Our Mission</span>
           </h2>
           <p className="section-body">
-            Dedicated professionals committed to creating meaningful impact in the lives of Nigerian youth.
+            Dedicated to creating meaningful impact in the lives of Nigerian youth.
           </p>
         </div>
 
-        <div className="team__rail" aria-hidden="true"><span /><span /></div>
-        <div className="team__scroller" aria-label="Our team members">
-          {team.map((m, i) => (
-            <div
-              className="team__card-slot"
-              key={m.id}
-              data-aos="fade-up"
-              data-aos-delay={Math.min(i * 80, 320)}
-            >
-              <TeamCard {...m} number={i + 1} />
-            </div>
-          ))}
-        </div>
-        <p className="team__scroll-hint">Scroll sideways to meet the team <span aria-hidden="true">→</span></p>
+        <article className="founder-card" data-aos="fade-up">
+          <div className="founder-card__img-wrap">
+            <img src={founder.image} alt={founder.name} loading="eager" decoding="async" />
+          </div>
+          <div className="founder-card__body">
+            <span className="founder-card__eyebrow">Founder</span>
+            <h3 className="founder-card__name">{founder.name}</h3>
+            <p className="founder-card__title">{founder.title}</p>
+          </div>
+        </article>
       </div>
     </section>
   );
