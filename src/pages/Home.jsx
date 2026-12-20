@@ -9,6 +9,7 @@ import ImpactMoments from '../components/ImpactMoments';
 import Team from '../components/Team';
 import Testimonials from '../components/Testimonials';
 import Gallery from '../components/Gallery';
+import Partners from '../components/Partners';
 import PartnerWithUs from '../components/PartnerWithUs';
 import CallToAction from '../components/CallToAction';
 
@@ -26,6 +27,7 @@ export default function Home() {
       <Team />
       <Testimonials />
       <Gallery />
+      <Partners />
       <PartnerWithUs />
       <CallToAction />
     </>

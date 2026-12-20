@@ -2,6 +2,7 @@ import ibidunImg from '../images/ibidun-allison.jpg';
 import ituahImg from '../images/ituah-ighodalo.jpg';
 import trinityHouseLogo from '../images/trinity-house-logo.png';
 import mseLogo from '../images/mse-logo.png';
+import lekeImg from '../images/leke-olufade.jpg';
 
 const advisoryBoard = [
   {
@@ -28,7 +29,7 @@ const advisoryBoard = [
     name: 'Pastor Leke Olufade',
     title: 'Minister, Mentor & Community Builder',
     bio: `A dedicated minister, mentor, and community builder, Pastor Leke Olufade is known for his commitment to spiritual growth, value-based leadership, and youth development. Through his pastoral work and mentorship initiatives, he has guided countless young people toward personal discipline, moral clarity, and constructive civic engagement. Serving as a promoter and member of the Advisory Board, he reinforces the Youth Engage Programme's core mission of raising principled, resilient, and socially responsible leaders for Nigeria's future.`,
-    image: null,
+    image: lekeImg,
     orgLogo: mseLogo,
     orgName: 'Managerial School of Excellence',
   },
