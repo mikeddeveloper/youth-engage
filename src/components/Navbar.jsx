@@ -40,6 +40,7 @@ export default function Navbar() {
           <nav className={`navbar__nav${open ? ' navbar__nav--open' : ''}`} aria-label="Main navigation">
             <a href={hrefFor('about')} className="navbar__link" onClick={() => setOpen(false)}>About</a>
             <a href={hrefFor('personalities')} className="navbar__link" onClick={() => setOpen(false)}>Personalities</a>
+            <a href={hrefFor('advisory-board')} className="navbar__link" onClick={() => setOpen(false)}>Advisory Board</a>
             <Link to="/events" className="navbar__link" onClick={() => setOpen(false)}>Events</Link>
             <a href={hrefFor('gallery')} className="navbar__link" onClick={() => setOpen(false)}>Gallery</a>
             <Link to="/join" className="btn-red navbar__cta" onClick={() => setOpen(false)}>Join Us</Link>

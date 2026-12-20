@@ -4,6 +4,7 @@ import ConvenerMessage from '../components/ConvenerMessage';
 import Vision from '../components/Vision';
 import Mission from '../components/Mission';
 import Personalities from '../components/Personalities';
+import AdvisoryBoard from '../components/AdvisoryBoard';
 import ImpactMoments from '../components/ImpactMoments';
 import Team from '../components/Team';
 import Testimonials from '../components/Testimonials';
@@ -20,6 +21,7 @@ export default function Home() {
       <Vision />
       <Mission />
       <Personalities />
+      <AdvisoryBoard />
       <ImpactMoments />
       <Team />
       <Testimonials />

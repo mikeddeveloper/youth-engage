@@ -1,0 +1,110 @@
+.advisory-board {
+  background: var(--red-tint);
+  padding: 110px 0;
+  overflow: hidden;
+}
+
+.advisory-board__header {
+  text-align: center;
+  margin: 0 auto 56px;
+  max-width: 580px;
+}
+
+.advisory-board__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+}
+
+.advisor-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+  padding: 36px 28px 32px;
+  background: var(--white);
+  border: 1px solid rgba(30, 30, 36, 0.08);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.28s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              box-shadow 0.28s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.advisor-card__org-logo {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+  padding: 2px;
+}
+.advisor-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.advisor-card__img-wrap {
+  width: 128px;
+  height: 128px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 20px;
+  border: 4px solid var(--red-tint);
+  box-shadow: 0 10px 24px rgba(30, 30, 36, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(212, 53, 53, 0.16) 0%, rgba(212, 53, 53, 0.06) 100%);
+}
+.advisor-card__img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.advisor-card__placeholder {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--red);
+}
+
+.advisor-card__name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--charcoal);
+  line-height: 1.35;
+  margin-bottom: 6px;
+}
+.advisor-card__aka {
+  font-weight: 500;
+  color: var(--text-muted);
+  font-size: 0.95em;
+}
+
+.advisor-card__title {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--red);
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+.advisor-card__bio {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  text-align: left;
+}
+
+@media (max-width: 600px) {
+  .advisory-board { padding: 80px 0; }
+  .advisory-board__header { margin-bottom: 42px; }
+  .advisory-board__grid { grid-template-columns: 1fr; }
+  .advisor-card { padding: 30px 22px 26px; }
+}
